@@ -4,7 +4,7 @@ Eure gemeinsame Welt liegt in einem **privaten** GitHub-Repository. Wer eingelad
 spielt, und danach lädt der Mod den neuen Stand wieder hoch. Ihr spielt **abwechselnd**, nicht gleichzeitig.
 Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 
-Website mit Download und Anleitung: <https://raketenbomber.github.io/welt-teilen/>
+Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
 1. `weltteilen-4.1.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
@@ -23,6 +23,8 @@ Es werden nur Versionen mit derselben ersten Zahl (4.x) geholt. Abschalten: `"au
 
 ## Mitspielen
 GitHub-Namen verschicken → **Neu laden** → **Annehmen** → **Spielen**. Einladung schon im Browser angenommen? Dann **Öffnen**.
+
+Falsches Repository oder leere Liste? **Wechseln** → **Öffnen**. Zum Mitspielen nicht auf **Anlegen** klicken.
 
 ## Gut zu wissen
 - Jeder hat sein eigenes Inventar und seine eigene Position.
