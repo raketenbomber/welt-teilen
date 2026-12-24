@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Welt Teilen Mod</title>
-<meta name="description" content="Minecraft-Mod für FTB Evolution 2: eine gemeinsame Welt über GitHub teilen und abwechselnd spielen. Download und Anleitung.">
+<meta name="description" content="Minecraft-Mod für FTB Evolution 2: eine gemeinsame Welt verschlüsselt über GitHub teilen und abwechselnd spielen. Download und Anleitung.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&family=Pixelify+Sans:wght@600;700&display=swap">
 <style>
@@ -43,6 +43,7 @@ li.step>.game{justify-items:stretch}
 .game .hit{outline:3px solid #ffe14d}
 .game .f{background:#000;border:1px solid #aaa;flex:1 1 180px;overflow-wrap:anywhere}
 .game .w{background:#1a1512;justify-content:space-between}
+.soft{background:var(--soft)}.soft li.step{border-color:var(--sky)}.soft .box{background:var(--page)}
 .dirt{background:var(--dirt);color:#fff}
 .dirt .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .dirt h2{grid-column:1/-1}.dirt h3{margin-bottom:10px}
@@ -59,18 +60,18 @@ footer .in{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;al
 <header class="band"><div class="in">
   <div class="txt">
     <h1>Eine Welt, zwei Spieler, kein Server</h1>
-    <p>Mit dem Mod „Welt Teilen“ holst du dir eure gemeinsame FTB-Evolution-2-Welt von GitHub, spielst und gibst sie danach weiter.</p>
+    <p>Mit dem Mod „Welt Teilen“ holst du dir eure gemeinsame FTB-Evolution-2-Welt von GitHub, spielst und gibst sie danach weiter. Verschlüsselt, mit einem Passwort für euch beide.</p>
     <div class="row">
-      <a class="btn" href="https://github.com/raketenbomber/welt-teilen/releases/download/v2.0.0/weltteilen-2.0.0.jar">Mod herunterladen</a>
+      <a class="btn" href="https://github.com/raketenbomber/welt-teilen/releases/download/v3.0.0/weltteilen-3.0.0.jar">Mod herunterladen</a>
       <a href="#anleitung">Zur Anleitung</a>
     </div>
-    <small>Version 2.0.0, Minecraft 26.1.2, NeoForge.</small>
+    <small>Version 3.0.0, Minecraft 26.1.2, NeoForge.</small>
   </div>
   <svg id="isle" viewBox="0 0 640 560" role="img" aria-label="Schwebende Insel aus Blöcken mit Haus, Bäumen und See"></svg>
 </div></header>
 
 <main class="band" id="anleitung"><div class="in">
-  <h2>In vier Schritten startklar</h2>
+  <h2>Bei einem Freund mitspielen</h2>
   <ol>
     <li class="step"><div>
       <h3>1. Mod in den Ordner legen</h3>
@@ -82,33 +83,50 @@ footer .in{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;al
     </div></li>
 
     <li class="step"><div>
-      <h3>2. Privates Repository für die Welt</h3>
-      <p>Einer von euch legt auf GitHub ein <b>privates</b> Repository an und lädt den anderen unter „Settings“ → „Collaborators“ ein. Der andere nimmt die Einladung an. Beide brauchen ein GitHub-Konto.</p>
-    </div><div class="box">
-      <a class="link" href="https://github.com/new?name=minecraft-welt&amp;visibility=private">Repository anlegen</a>
-      <a class="link" href="https://github.com/notifications">Einladung ansehen</a>
-      <a class="link" href="https://github.com/signup">Neues GitHub-Konto erstellen</a>
-    </div></li>
-
-    <li class="step"><div>
-      <h3>3. Token erstellen</h3>
-      <p>Jeder erstellt sein eigenes. Damit darf der Mod die Welt laden und speichern. Auf der GitHub-Seite ist alles Nötige schon angehakt: ganz unten auf „Generate token“ klicken und das Token kopieren.</p>
-    </div><div class="box">
-      <a class="link" href="https://github.com/settings/tokens/new?scopes=repo&amp;description=Welt%20Teilen%20Mod">Token auf GitHub erstellen</a>
-      <p>Das Token ist wie ein Passwort und gilt für alle deine Repositorys. Schick es niemandem.</p>
-    </div></li>
-
-    <li class="step"><div>
-      <h3>4. Im Spiel verbinden</h3>
-      <p>Öffne <b>Einzelspieler</b> und klicke oben links auf <b>Welten auf GitHub</b>, dann auf <b>Token einfügen</b>. Trage euer Repository als <b>besitzer/repository</b> ein und klicke auf <b>Verbinden</b>.</p>
-      <p>Beim ersten Mal lädt der Besitzer mit <b>Eigene Welt hochladen</b> die Welt hoch. Mach vorher eine Kopie davon. Danach klickt jeder nur noch auf <b>Spielen</b>.</p>
-    </div><div class="game" role="img" aria-label="Nachgebauter Bildschirm Welten auf GitHub mit den Knöpfen Verbinden, Token einfügen und Spielen">
+      <h3>2. Einladung einfügen</h3>
+      <p>Dein Freund schickt dir eine Einladung. Öffne im Spiel <b>Einzelspieler</b> und klicke oben links auf <b>Welten auf GitHub</b>. Füge die Einladung links ein, klicke auf <b>Verbinden</b> und bei der Welt auf <b>Spielen</b>.</p>
+      <p>Mehr ist nicht nötig: kein GitHub-Konto und kein Token.</p>
+    </div><div class="game" role="img" aria-label="Nachgebauter Bildschirm Welten auf GitHub mit eingefügter Einladung und den Knöpfen Verbinden und Spielen">
       <div>Welten auf GitHub</div>
-      <div><span class="f">besitzer/repository</span><span class="b">Verbinden</span><span class="b">Token einfügen</span></div>
+      <div><span class="f">besitzer/repository#passwort</span><span class="b">Verbinden</span></div>
       <div class="w"><span>Unsere Welt</span><span class="b hit">Spielen</span></div>
     </div></li>
   </ol>
 </div></main>
+
+<section class="band soft"><div class="in">
+  <h2>Eigene Welt teilen</h2>
+  <p style="margin-top:16px">Das macht nur der Besitzer der Welt, und nur einmal. Klicke im Spiel auf <b>Welten auf GitHub</b> und dann auf <b>Einrichten</b>. Der Bildschirm führt dich durch die ersten drei Schritte.</p>
+  <ol>
+    <li class="step"><div>
+      <h3>1. Öffentliches Repository</h3>
+      <p>Lege auf GitHub ein öffentliches Repository nur für die Welt an und trage es im Spiel ein. Alles darin wird verschlüsselt, auch die Namen von Welt und Spielern.</p>
+    </div><div class="box">
+      <a class="link" href="https://github.com/new?name=minecraft-welt&amp;visibility=public">Repository anlegen</a>
+    </div></li>
+    <li class="step"><div>
+      <h3>2. Passwort</h3>
+      <p>Der Mod schlägt ein sicheres Passwort vor. Behalte es am besten. Die verschlüsselte Welt kann jeder herunterladen, deshalb schützt sie nur ein Passwort, das niemand erraten kann.</p>
+    </div><div class="box">
+      <p>Ohne das Passwort kommt niemand mehr an die Welt auf GitHub, auch du nicht. Schreib es dir auf.</p>
+    </div></li>
+    <li class="step"><div>
+      <h3>3. Token für dieses Repository</h3>
+      <p>Der Knopf <b>Token erstellen</b> öffnet GitHub. Wähle dort:</p>
+    </div><div class="box">
+      <p><b>Repository access:</b> „Only select repositories“ und nur das neue Repository</p>
+      <p><b>Contents:</b> „Read and write“ (schon eingestellt)</p>
+      <p>Danach „Generate token“, kopieren und im Spiel auf <b>Kopiertes Token einfügen</b> klicken.</p>
+    </div></li>
+    <li class="step"><div>
+      <h3>4. Hochladen und einladen</h3>
+      <p>Mach eine Kopie deiner Welt. Klicke dann auf <b>Eigene Welt hochladen</b> und danach auf <b>Einladung kopieren</b>.</p>
+    </div><div class="box">
+      <p>Schick die Einladung nur deinem Freund, denn sie enthält das Passwort. Wer sie hat, kann die Welt laden, ändern und löschen.</p>
+    </div></li>
+  </ol>
+</div></section>
+
 
 <section class="band dirt"><div class="in">
   <h2>So teilt ihr euch die Welt</h2>
@@ -119,7 +137,8 @@ footer .in{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;al
 
 <section class="band"><div class="in">
   <h2 style="margin-bottom:24px">Wenn etwas hakt</h2>
-  <details open><summary>Das Repository wird nicht gefunden</summary><p>Prüfe die Schreibweise und ob du die Einladung angenommen hast. Das Token braucht den Haken bei „repo“.</p></details>
+  <details open><summary>„Das Passwort ist falsch“</summary><p>Lass dir die Einladung noch einmal schicken und kopiere sie vollständig, vom Repository bis zum letzten Zeichen des Passworts.</p></details>
+  <details><summary>Der Zugang ist abgelaufen</summary><p>Das Token gilt höchstens ein Jahr. Der Besitzer klickt auf „Einrichten“, gibt dasselbe Passwort ein und fügt ein neues Token ein. Die Einladung bleibt gleich.</p></details>
   <details><summary>Der Knopf „Welten auf GitHub“ fehlt</summary><p>Die Datei liegt im falschen Ordner, oder das Spiel lief noch. Prüfe den mods-Ordner genau der Instanz, die du startest, und starte neu.</p></details>
   <details><summary>Die Welt bleibt gesperrt</summary><p>Der andere spielt noch, oder sein Upload fehlt nach einem Absturz. Er startet dann das Spiel noch einmal. „Entsperren“ nur benutzen, wenn wirklich niemand mehr spielt.</p></details>
   <details><summary>Der erste Start dauert lange</summary><p>Beim ersten Mal wird die ganze Welt geladen. Danach überträgt der Mod nur noch geänderte Dateien.</p></details>
