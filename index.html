@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Welt Teilen Mod</title>
+<meta name="description" content="Minecraft-Mod für FTB Evolution 2: eine gemeinsame Welt über GitHub teilen und abwechselnd spielen. Download und Anleitung.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&family=Pixelify+Sans:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#7fd0ff,#132a4d);--ink:light-dark(#10253a,#eef6ff);--page:light-dark(#fff,#0c1a31);--dirt:light-dark(#5b3a22,#3a2516);--btn:#c92a1c;--soft:light-dark(#e3f4ff,#1b3560);--link:light-dark(#0a5a96,#8fd2ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans","Courier New",monospace;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(32px,4vw,42px)}h3{font-size:25px}
+p{margin:0;max-width:62ch}
+a{color:var(--link)}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+header{background:var(--sky);padding-bottom:0!important;overflow:hidden}
+header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:center}
+header .txt{display:grid;gap:20px;padding-bottom:40px}
+header svg{display:block;width:100%;height:auto;margin-bottom:-6%}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 26px;background:var(--btn);color:#fff;font-weight:800;font-size:19px;text-decoration:none;border:0;box-shadow:inset 0 -5px #0003,inset 0 3px #fff4;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.row a:not(.btn){color:var(--ink);font-weight:700;padding:10px 0}
+small{font-size:15px}
+ol{list-style:none;margin:36px 0 0;padding:0}
+li.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;padding:32px 0;border-top:3px solid var(--soft);align-items:center}
+li.step>div{display:grid;gap:14px;justify-items:start}
+.box{background:var(--soft);padding:20px;width:100%;display:grid;gap:12px;justify-items:start}
+code{font:15px/1.5 Consolas,monospace;overflow-wrap:anywhere}
+.copy{min-height:44px;padding:8px 18px;border:2px solid var(--ink);background:none;color:var(--ink);font:700 16px "Nunito Sans",sans-serif;cursor:pointer}
+.link{display:inline-block;padding:10px 0;font-weight:700}
+.game{background:#2d2622;color:#fff;padding:12px;width:100%;font:600 14px "Pixelify Sans",monospace;display:grid;gap:10px}
+li.step>.game{justify-items:stretch}
+.game div{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.game span{padding:7px 10px}
+.game .b{background:#777;box-shadow:inset 0 -3px #0005,inset 0 2px #fff5;text-shadow:1px 1px #000}
+.game .hit{outline:3px solid #ffe14d}
+.game .f{background:#000;border:1px solid #aaa;flex:1 1 180px;overflow-wrap:anywhere}
+.game .w{background:#1a1512;justify-content:space-between}
+.dirt{background:var(--dirt);color:#fff}
+.dirt .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.dirt h2{grid-column:1/-1}.dirt h3{margin-bottom:10px}
+details{border-top:3px solid var(--soft);padding:6px 0}
+summary{cursor:pointer;font-weight:800;padding:12px 0}
+details p{padding-bottom:14px}
+footer{background:var(--sky)}
+footer .in{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+@media(max-width:640px){header .in,li.step,.dirt .in{grid-template-columns:minmax(0,1fr)}header .txt{padding-bottom:0}header svg{max-width:420px;margin-inline:auto}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+  <div class="txt">
+    <h1>Eine Welt, zwei Spieler, kein Server</h1>
+    <p>Mit dem Mod „Welt Teilen“ holst du dir eure gemeinsame FTB-Evolution-2-Welt von GitHub, spielst und gibst sie danach weiter.</p>
+    <div class="row">
+      <a class="btn" href="https://github.com/raketenbomber/welt-teilen/releases/download/v2.0.0/weltteilen-2.0.0.jar">Mod herunterladen</a>
+      <a href="#anleitung">Zur Anleitung</a>
+    </div>
+    <small>Version 2.0.0, Minecraft 26.1.2, NeoForge.</small>
+  </div>
+  <svg id="isle" viewBox="0 0 640 560" role="img" aria-label="Schwebende Insel aus Blöcken mit Haus, Bäumen und See"></svg>
+</div></header>
+
+<main class="band" id="anleitung"><div class="in">
+  <h2>In vier Schritten startklar</h2>
+  <ol>
+    <li class="step"><div>
+      <h3>1. Mod in den Ordner legen</h3>
+      <p>Beide laden den Mod herunter und beenden Minecraft. Öffne den Ordner deiner FTB-Evolution-2-Instanz und lege die Datei dort in <b>mods</b>. Eine ältere weltteilen-Datei löschst du vorher.</p>
+    </div><div class="box">
+      <p>FTB App: Drücke Windows + R, füge das ein und öffne dann „ftb evolution 2“ → „mods“.</p>
+      <code id="path">%LOCALAPPDATA%\.ftba\instances</code>
+      <button class="copy" id="c1" data-c="path">Pfad kopieren</button>
+    </div></li>
+
+    <li class="step"><div>
+      <h3>2. Privates Repository für die Welt</h3>
+      <p>Einer von euch legt auf GitHub ein <b>privates</b> Repository an und lädt den anderen unter „Settings“ → „Collaborators“ ein. Der andere nimmt die Einladung an. Beide brauchen ein GitHub-Konto.</p>
+    </div><div class="box">
+      <a class="link" href="https://github.com/new?name=minecraft-welt&amp;visibility=private">Repository anlegen</a>
+      <a class="link" href="https://github.com/notifications">Einladung ansehen</a>
+      <a class="link" href="https://github.com/signup">Neues GitHub-Konto erstellen</a>
+    </div></li>
+
+    <li class="step"><div>
+      <h3>3. Token erstellen</h3>
+      <p>Jeder erstellt sein eigenes. Damit darf der Mod die Welt laden und speichern. Auf der GitHub-Seite ist alles Nötige schon angehakt: ganz unten auf „Generate token“ klicken und das Token kopieren.</p>
+    </div><div class="box">
+      <a class="link" href="https://github.com/settings/tokens/new?scopes=repo&amp;description=Welt%20Teilen%20Mod">Token auf GitHub erstellen</a>
+      <p>Das Token ist wie ein Passwort und gilt für alle deine Repositorys. Schick es niemandem.</p>
+    </div></li>
+
+    <li class="step"><div>
+      <h3>4. Im Spiel verbinden</h3>
+      <p>Öffne <b>Einzelspieler</b> und klicke oben links auf <b>Welten auf GitHub</b>, dann auf <b>Token einfügen</b>. Trage euer Repository als <b>besitzer/repository</b> ein und klicke auf <b>Verbinden</b>.</p>
+      <p>Beim ersten Mal lädt der Besitzer mit <b>Eigene Welt hochladen</b> die Welt hoch. Mach vorher eine Kopie davon. Danach klickt jeder nur noch auf <b>Spielen</b>.</p>
+    </div><div class="game" role="img" aria-label="Nachgebauter Bildschirm Welten auf GitHub mit den Knöpfen Verbinden, Token einfügen und Spielen">
+      <div>Welten auf GitHub</div>
+      <div><span class="f">besitzer/repository</span><span class="b">Verbinden</span><span class="b">Token einfügen</span></div>
+      <div class="w"><span>Unsere Welt</span><span class="b hit">Spielen</span></div>
+    </div></li>
+  </ol>
+</div></main>
+
+<section class="band dirt"><div class="in">
+  <h2>So teilt ihr euch die Welt</h2>
+  <div><h3>Abwechselnd spielen</h3><p>Solange einer spielt, ist die Welt für den anderen gesperrt. So überschreibt ihr euch nichts.</p></div>
+  <div><h3>Upload abwarten</h3><p>Verlasse die Welt über „Speichern und zum Titelbildschirm“ und warte, bis der Upload fertig ist. Dann ist sie frei.</p></div>
+  <div><h3>Gleiche Pack-Version</h3><p>Nutzt beide dieselbe Version von FTB Evolution 2. Fehlen Mods, warnt der Mod, bevor Blöcke verschwinden.</p></div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2 style="margin-bottom:24px">Wenn etwas hakt</h2>
+  <details open><summary>Das Repository wird nicht gefunden</summary><p>Prüfe die Schreibweise und ob du die Einladung angenommen hast. Das Token braucht den Haken bei „repo“.</p></details>
+  <details><summary>Der Knopf „Welten auf GitHub“ fehlt</summary><p>Die Datei liegt im falschen Ordner, oder das Spiel lief noch. Prüfe den mods-Ordner genau der Instanz, die du startest, und starte neu.</p></details>
+  <details><summary>Die Welt bleibt gesperrt</summary><p>Der andere spielt noch, oder sein Upload fehlt nach einem Absturz. Er startet dann das Spiel noch einmal. „Entsperren“ nur benutzen, wenn wirklich niemand mehr spielt.</p></details>
+  <details><summary>Der erste Start dauert lange</summary><p>Beim ersten Mal wird die ganze Welt geladen. Danach überträgt der Mod nur noch geänderte Dateien.</p></details>
+</div></section>
+
+<footer class="band"><div class="in">
+  <p>Welt Teilen ist ein Fanprojekt und gehört nicht zu Mojang, Microsoft oder FTB.</p>
+  <a class="link" style="color:var(--ink)" href="https://github.com/raketenbomber/welt-teilen">Mod auf GitHub ansehen</a>
+</div></footer>
+
+<script>
+{
+  // Isometric block island: [top, left, right] colours per block type
+  const C={g:['#6cc24a','#4f9a35','#3f7d2b'],d:['#9a6a42','#855735','#6b4429'],s:['#a9b0b6','#878e95','#6d747b'],w:['#4aa3f0','#2f83d0','#2569ab'],l:['#3f9a3c','#2f7a2e','#246124'],t:['#8a6238','#6f4c2a','#573a1f'],p:['#d9a866','#c08d4d','#a1733b'],r:['#d8432f','#b23223','#8f261a'],n:['#fff2a0','#ffdf5a','#f2c230']};
+  const S=30,N=9,X=320,Y=170,b=[];
+  const put=(x,y,z,c)=>b.push([x,y,z,c]);
+  for(let x=0;x<N;x++)for(let y=0;y<N;y++){
+    const r=Math.hypot(x-4,y-4); if(r>4.9)continue;
+    const lake=x>4&&y>4&&r<4.3&&x+y<13;
+    put(x,y,0,lake?'w':'g');
+    const depth=Math.round((5.2-r)*1.1)+(x*7+y*3)%2;
+    for(let k=1;k<=depth;k++)put(x,y,-k,k<2?'d':'s');
+  }
+  for(let x=1;x<4;x++)for(let y=3;y<6;y++)for(let z=1;z<3;z++)put(x,y,z,z==1&&(y==4&&x==3||x==2&&y==5)?'n':'p');
+  for(let x=1;x<4;x++)for(let y=3;y<6;y++)put(x,y,3,'r');
+  put(2,4,4,'r');
+  for(const [x,y] of [[6,2],[3,7]]){for(let z=1;z<3;z++)put(x,y,z,'t');
+    for(let i=-1;i<2;i++)for(let j=-1;j<2;j++)put(x+i,y+j,3,'l');put(x,y,4,'l')}
+  b.sort((p,q)=>p[0]+p[1]+p[2]-q[0]-q[1]-q[2]||p[2]-q[2]);
+  const w=S*.95,h=S*.5,v=S*1.05,P=(c,a)=>`<path fill="${c}" stroke="${c}" stroke-width=".6" d="M${a.map(q=>q.map(n=>n.toFixed(1)).join(' ')).join('L')}Z"/>`;
+  let o='';
+  for(const [x,y,W] of [[20,90,130],[480,50,140],[500,400,110],[30,380,90]])o+=`<g fill="#fff" opacity=".55"><rect x="${x}" y="${y}" width="${W}" height="22"/><rect x="${x+24}" y="${y-20}" width="${W*.5}" height="20"/></g>`;
+  for(const [x,y,z,c] of b){const a=X+(x-y)*w,t=Y+(x+y)*h-z*v,k=C[c];
+    o+=P(k[1],[[a-w,t],[a,t+h],[a,t+h+v],[a-w,t+v]])+P(k[2],[[a+w,t],[a,t+h],[a,t+h+v],[a+w,t+v]])+P(k[0],[[a,t-h],[a+w,t],[a,t+h],[a-w,t]])}
+  document.getElementById('isle').innerHTML=o;
+  for(const e of document.querySelectorAll('.copy')){const old=e.textContent;e.onclick=async()=>{
+    const src=document.getElementById(e.dataset.c);
+    try{await navigator.clipboard.writeText(src.textContent);e.textContent='Kopiert'}
+    catch{getSelection().selectAllChildren(src);e.textContent='Markiert, jetzt Strg + C'}
+    setTimeout(()=>e.textContent=old,2000)}}
+}
+</script>
+</body>
+</html>
