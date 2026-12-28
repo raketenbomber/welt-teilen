@@ -12,7 +12,7 @@ Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
-1. `weltteilen-4.6.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
+1. `weltteilen-4.7.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
 2. Einzelspieler → unten **GitHub**. Der Mod führt durch [Konto](https://github.com/signup) und
    [Token](https://github.com/settings/tokens/new?scopes=repo&description=Welt%20Teilen%20Mod) (Haken bei `repo` ist gesetzt).
    Token kopieren, **Einfügen**. Mit der GitHub CLI (`gh auth login`) ist kein Token nötig.
@@ -36,7 +36,10 @@ Rezept (H = beliebiger Baumstamm):
 Hinstellen, Rechtsklick, Sender oder eigene MP3-/OGG-Datei wählen (höchstens 30 MB, Ordner `radio-musik` in der Instanz).
 Eigene Lieder schickt der Mod an die Mitspieler in der Nähe, Sender lädt jeder PC selbst. Der Klang wird mit der
 Entfernung leiser, Wände dämpfen, Räume und Höhlen hallen. Lautstärke und Equalizer gelten für alle.
-Alle brauchen 4.6.0. Wer die Welt mit einer älteren Version öffnet, löscht damit die Radios darin.
+Ab 4.7.0 spielt es auch in der Hand, in der Zweithand und auf dem Rücken (Rücken-Platz von Curios). Menü: **Alt + M** oder
+Rechtsklick in die Luft. Aus der Zweithand hinstellen: Schleichen + Rechtsklick. Weggesteckt ist es still.
+Radios anderer nur für sich leiser stellen oder stummschalten: **Alt + M**, mit eigenem Radio dort auf **Mitspieler**.
+Alle brauchen 4.7.0. Wer die Welt mit einer älteren Version öffnet, kann damit die Radios darin löschen.
 Der MP3-Decoder ist JLayer 1.0.1 (LGPL), Hinweise liegen im Jar unter `META-INF`.
 
 ## Welt teilen
