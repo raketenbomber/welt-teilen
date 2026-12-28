@@ -12,7 +12,7 @@ Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
-1. `weltteilen-4.5.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
+1. `weltteilen-4.6.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
 2. Einzelspieler → unten **GitHub**. Der Mod führt durch [Konto](https://github.com/signup) und
    [Token](https://github.com/settings/tokens/new?scopes=repo&description=Welt%20Teilen%20Mod) (Haken bei `repo` ist gesetzt).
    Token kopieren, **Einfügen**. Mit der GitHub CLI (`gh auth login`) ist kein Token nötig.
@@ -25,6 +25,19 @@ in Discord einen Webhook für den Kanal erstellen, URL kopieren, im GitHub-Menü
 Ab 4.3.0 zeigt das GitHub-Menü oben links Version und Update-Status, dazu kommt eine Einblendung.
 Es werden nur Versionen mit derselben ersten Zahl (4.x) geholt. Abschalten: `"autoUpdate": false` in
 `C:\Users\<du>\.weltteilen\config.json`.
+
+## Baustellenradio (ab 4.6.0)
+Rezept (H = beliebiger Baumstamm):
+
+    H  Notenblock     H
+    H  Diamantblock   H
+    H  Redstoneblock  H
+
+Hinstellen, Rechtsklick, Sender oder eigene MP3-/OGG-Datei wählen (höchstens 30 MB, Ordner `radio-musik` in der Instanz).
+Eigene Lieder schickt der Mod an die Mitspieler in der Nähe, Sender lädt jeder PC selbst. Der Klang wird mit der
+Entfernung leiser, Wände dämpfen, Räume und Höhlen hallen. Lautstärke und Equalizer gelten für alle.
+Alle brauchen 4.6.0. Wer die Welt mit einer älteren Version öffnet, löscht damit die Radios darin.
+Der MP3-Decoder ist JLayer 1.0.1 (LGPL), Hinweise liegen im Jar unter `META-INF`.
 
 ## Welt teilen
 **Anlegen** (privates Repository) → **Hochladen** (vorher eine Kopie machen) → **Einladen** (GitHub-Name des Freundes).
@@ -42,3 +55,11 @@ Falsches Repository oder leere Liste? **Wechseln** → **Öffnen**. Zum Mitspiel
 - In öffentliche Repositorys lädt der Mod nichts hoch, weil die Welt unverschlüsselt ist.
 - Das Token liegt unverschlüsselt in `C:\Users\<du>\.weltteilen\config.json`. Gib es niemandem.
 
+## Selbst bauen
+```powershell
+powershell -ExecutionPolicy Bypass -File build.ps1
+```
+Frühere Versionen liegen in `archiv` (v3 = Variante mit Passwort).
+
+Neue Version veröffentlichen: Nummer in `build.ps1` und `neoforge.mods.toml` erhöhen, bauen, die Jar als `weltteilen-X.Y.Z.jar`
+an ein neues Release (latest) hängen. Für eine andere Minecraft-Version die erste Zahl erhöhen.
