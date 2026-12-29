@@ -16,7 +16,7 @@ Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
-1. `weltteilen-4.12.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
+1. `weltteilen-4.13.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
 2. Einzelspieler → unten **GitHub**. Der Mod führt durch [Konto](https://github.com/signup) und
    [Token](https://github.com/settings/tokens/new?scopes=repo&description=Welt%20Teilen%20Mod) (Haken bei `repo` ist gesetzt).
    Token kopieren, **Einfügen**. Mit der GitHub CLI (`gh auth login`) ist kein Token nötig.
@@ -30,6 +30,9 @@ gilt die neue Version erst ab dem nächsten Start.
 Ab 4.4.0 kann eine Nachricht in Discord zeigen, wer gerade spielt, seit wann und wie lange die letzte Runde war:
 in Discord einen Webhook für den Kanal erstellen, URL kopieren, im GitHub-Menü auf **Discord** und **Einfügen** klicken.
 Ab 4.3.0 zeigt das GitHub-Menü oben links Version und Update-Status, dazu kommt eine Einblendung.
+Ab 4.13.0 legt der Mod die kleine Datei `weltteilen-start.jar` in den `mods`-Ordner. Sie sucht und lädt neue Versionen, bevor
+NeoForge die Mods einliest, ein Start genügt also immer. Ohne Internet startet das Spiel ganz normal. Wer eine ältere Version hat
+als der Host oder die Welt, bekommt eine klare Meldung statt eines Verbindungsabbruchs.
 Es werden nur Versionen mit derselben ersten Zahl (4.x) geholt. Abschalten: `"autoUpdate": false` in
 `C:\Users\<du>\.weltteilen\config.json`.
 
