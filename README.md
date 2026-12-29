@@ -16,7 +16,7 @@ Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
-1. `weltteilen-4.13.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
+1. `weltteilen-4.14.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
 2. Einzelspieler → unten **GitHub**. Der Mod führt durch [Konto](https://github.com/signup) und
    [Token](https://github.com/settings/tokens/new?scopes=repo&description=Welt%20Teilen%20Mod) (Haken bei `repo` ist gesetzt).
    Token kopieren, **Einfügen**. Mit der GitHub CLI (`gh auth login`) ist kein Token nötig.
@@ -64,6 +64,15 @@ Der MP3-Decoder ist JLayer 1.0.1 (LGPL), Hinweise liegen im Jar unter `META-INF`
 GitHub-Namen verschicken → **Neu laden** → **Annehmen** → **Spielen**. Einladung schon im Browser angenommen? Dann **Öffnen**.
 
 Falsches Repository oder leere Liste? **Wechseln** → **Öffnen**. Zum Mitspielen nicht auf **Anlegen** klicken.
+
+## Backups (ab 4.14.0)
+
+- Beim Spielen lädt der Mod alle 5 Minuten ein Backup zu GitHub hoch, aber nur, was sich geändert hat (höchstens 1 MB pro
+  Sekunde, damit niemand laggt). Unten links im Pausenmenü steht, wann das letzte war.
+- Zurück geht es im GitHub-Menü bei der Welt: **Backups**, dann **Wiederherstellen**. Der Stand gilt danach für alle.
+- Nach einem Absturz ist die Welt noch gesperrt: erst **Entsperren**, dann **Backups**.
+- Es bleiben alle Backups der letzten Stunde, davor eins pro halbe Stunde. Nach drei weiteren Uploads der Welt werden sie
+  gelöscht.
 
 ## Gut zu wissen
 - Jeder hat sein eigenes Inventar und seine eigene Position.
