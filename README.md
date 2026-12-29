@@ -16,7 +16,7 @@ Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
-1. `weltteilen-4.9.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
+1. `weltteilen-4.10.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
 2. Einzelspieler → unten **GitHub**. Der Mod führt durch [Konto](https://github.com/signup) und
    [Token](https://github.com/settings/tokens/new?scopes=repo&description=Welt%20Teilen%20Mod) (Haken bei `repo` ist gesetzt).
    Token kopieren, **Einfügen**. Mit der GitHub CLI (`gh auth login`) ist kein Token nötig.
@@ -47,6 +47,11 @@ Ab 4.7.0 spielt es auch in der Hand, in der Zweithand und auf dem Rücken (Rück
 Rechtsklick in die Luft. Aus der Zweithand hinstellen: Schleichen + Rechtsklick. Weggesteckt ist es still.
 Radios anderer nur für sich leiser stellen oder stummschalten: **Alt + M**, mit eigenem Radio dort auf **Mitspieler**.
 Alle brauchen 4.7.0. Wer die Welt mit einer älteren Version öffnet, kann damit die Radios darin löschen.
+Lieder abgleichen (ab 4.10.0): Der Ordner `radio-musik` wird alle fünf Minuten über das private Repo abgeglichen (Release
+`weltteilen-musik`), mit einem Unterordner pro Spieler und einer Nachricht im Chat. Gelöschte Lieder kommen nicht wieder,
+bleiben aber bei den anderen. Abschalten: `"shareSongs": false` in `config.json`. Im Radio wählt „Playlist“ alle Lieder oder
+die von einem Spieler. Lieder blenden ineinander über.
+
 Der MP3-Decoder ist JLayer 1.0.1 (LGPL), Hinweise liegen im Jar unter `META-INF`.
 
 ## Welt teilen
