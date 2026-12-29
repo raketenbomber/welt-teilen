@@ -16,7 +16,7 @@ Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
-1. `weltteilen-4.10.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
+1. `weltteilen-4.10.1.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
 2. Einzelspieler → unten **GitHub**. Der Mod führt durch [Konto](https://github.com/signup) und
    [Token](https://github.com/settings/tokens/new?scopes=repo&description=Welt%20Teilen%20Mod) (Haken bei `repo` ist gesetzt).
    Token kopieren, **Einfügen**. Mit der GitHub CLI (`gh auth login`) ist kein Token nötig.
