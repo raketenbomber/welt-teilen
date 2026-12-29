@@ -16,7 +16,7 @@ Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
-1. `weltteilen-4.11.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
+1. `weltteilen-4.12.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
 2. Einzelspieler → unten **GitHub**. Der Mod führt durch [Konto](https://github.com/signup) und
    [Token](https://github.com/settings/tokens/new?scopes=repo&description=Welt%20Teilen%20Mod) (Haken bei `repo` ist gesetzt).
    Token kopieren, **Einfügen**. Mit der GitHub CLI (`gh auth login`) ist kein Token nötig.
@@ -89,3 +89,14 @@ Bis zu sechs CDJs auf gleicher Höhe neben das Mischpult oder aneinander stellen
 alle Decks. Lieder kommen aus `radio-musik` (höchstens 30 MB und 12 Minuten). Tasten: 1 bis 6 Play, mit Umschalt Cue, mit
 Strg Sync, mit Alt Kopfhörer, Pfeile links/rechts Crossfader, Leertaste Beat-Effekt. Alle brauchen 4.11.0: Wer die Welt mit
 einer älteren Version öffnet, kann damit die Geräte darin löschen.
+
+## Licht und Boxen (ab 4.12.0)
+
+Mit dem **AUX-Stecker** erst auf Mischpult oder Radio klicken, dann auf Lampen und Boxen. Kabel gibt es keine. Ein Klick
+verbindet alles Zusammenhängende, ein zweiter trennt es. Reichweite: 64 Blöcke vom Mischpult, 32 vom Radio. Lampen gehen nur am Mischpult.
+
+- **LED-Streifen** und **Matrix-Display**: Muster, Farben, Text und Strobo im Mischpult unter „LICHT“ (Taste L).
+- **Lautsprecher**: drehen sich zu dir, mit leerer Hand neu ausrichten.
+- **Subwoofer**: bis 3 mal 3 werden zu einer großen Box.
+
+Alle brauchen 4.12.0, sonst können die neuen Blöcke aus der Welt verschwinden. Rezepte stehen auf der Website.
