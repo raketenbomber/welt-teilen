@@ -16,7 +16,7 @@ Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
-1. `weltteilen-4.15.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
+1. `weltteilen-4.16.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
 2. Einzelspieler → unten **GitHub**. Der Mod führt durch [Konto](https://github.com/signup) und
    [Token](https://github.com/settings/tokens/new?scopes=repo&description=Welt%20Teilen%20Mod) (Haken bei `repo` ist gesetzt).
    Token kopieren, **Einfügen**. Mit der GitHub CLI (`gh auth login`) ist kein Token nötig.
@@ -107,9 +107,9 @@ einer älteren Version öffnet, kann damit die Geräte darin löschen.
 ## Licht und Boxen (ab 4.12.0)
 
 Mit dem **AUX-Stecker** erst auf Mischpult oder Radio klicken, dann auf Lampen und Boxen. Kabel gibt es keine. Ein Klick
-verbindet alles Zusammenhängende, ein zweiter trennt es. Reichweite: 64 Blöcke vom Mischpult, 32 vom Radio. Lampen gehen nur am Mischpult.
+verbindet alles Zusammenhängende, ein zweiter trennt es. Reichweite: 64 Blöcke vom Mischpult, 32 vom Radio.
 
-- **LED-Streifen** und **Matrix-Display**: Muster, Farben, Text und Strobo im Mischpult unter „LICHT“ (Taste L).
+- **LED-Streifen** und **Matrix-Display**: Muster, Farben, Text und Strobo im Mischpult unter „LICHT“ (Taste L). Am Radio unter „Licht“: Muster, Farbe und Helligkeit, „Text“ zeigt den Titel.
 - **Lautsprecher**: drehen sich zu dir, mit leerer Hand neu ausrichten.
 - **Subwoofer**: bis 3 mal 3 werden zu einer großen Box.
 
