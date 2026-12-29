@@ -66,11 +66,11 @@ footer .in{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;al
     <h1>Eine Welt für alle Freunde, ohne Server</h1>
     <p>Mit dem Mod „Welt Teilen“ holst du dir eure gemeinsame FTB-Evolution-2-Welt von GitHub, spielst und gibst sie danach weiter.</p>
     <div class="row">
-      <a class="btn" href="https://github.com/raketenbomber/welt-teilen/releases/download/v4.16.0/weltteilen-4.16.0.jar">Mod herunterladen</a>
+      <a class="btn" href="https://github.com/raketenbomber/welt-teilen/releases/download/v4.17.0/weltteilen-4.17.0.jar">Mod herunterladen</a>
       <a href="#video">Video ansehen</a>
       <a href="#anleitung">Zur Anleitung</a>
     </div>
-    <small>Version 4.16.0, Minecraft 26.1.2, NeoForge.</small>
+    <small>Version 4.17.0, Minecraft 26.1.2, NeoForge.</small>
   </div>
   <svg id="isle" viewBox="0 0 640 560" role="img" aria-label="Schwebende Insel aus Blöcken mit Haus, Bäumen und See"></svg>
 </div></header>
@@ -160,10 +160,15 @@ footer .in{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;al
     <li class="step"><div>
       <h3>2. Musik anmachen</h3>
       <p>Rechtsklick auf das Radio. Wähle einen von neun Sendern oder ziehe unter „Eigene Musik“ MP3- und OGG-Dateien ins Fenster. Lautstärke, Bass, Mitten und Höhen stellst du rechts ein. Alle in der Nähe hören mit, in Höhlen mit Hall. Lieder gehen weich ineinander über.</p>
-      <p>Eigene Lieder landen automatisch bei allen Freunden: Der Mod gleicht den Ordner <code>radio-musik</code> alle fünf Minuten ab und schreibt neue Lieder in den Chat. Jeder hat darin einen eigenen Ordner. Mit dem Knopf „Playlist“ hörst du alle Lieder zusammen oder nur die von einer Person, auf Wunsch gemischt.</p>
+      <p>Eigene Lieder landen automatisch bei allen Freunden: Der Mod gleicht den Ordner <code>radio-musik</code> alle fünf Minuten ab und schreibt neue Lieder in den Chat. Jeder hat darin einen eigenen Ordner. Auf Wunsch spielt das Radio sie gemischt.</p>
     </div><div><img src="img/radio-menue.webp" width="960" height="540" loading="lazy" alt="Menü des Baustellenradios mit Senderliste, Anzeige und Reglern"></div></li>
     <li class="step"><div>
-      <h3>3. Mitnehmen</h3>
+      <h3>3. Suchen und Playlists</h3>
+      <p>Unter „Eigene Musik“ tippst du oben in „Lied suchen“ einen Teil vom Titel oder den Namen eines Freundes ein.</p>
+      <p>Der Knopf daneben zeigt, was gerade gespielt wird, zum Beispiel „Alle“. Dort wählst du die Lieder einer Person oder legst eigene Playlists an und kreuzt an, was hinein soll. Mit dem „+“ neben einem Lied geht es auch einzeln. Deine Playlists siehst nur du.</p>
+    </div><div><img src="img/radio-playlists.webp" width="960" height="540" loading="lazy" alt="Liederliste im Radio mit Suchfeld und Kästchen zum Ankreuzen für eine Playlist"></div></li>
+    <li class="step"><div>
+      <h3>4. Mitnehmen</h3>
       <p>Das Radio spielt auch in der Haupthand, in der Zweithand und auf dem Rücken. Für den Rücken legst du es in den Rücken-Platz von Curios, dort passt dann kein Rucksack mehr hinein. Das Menü öffnest du mit Alt + M oder mit Rechtsklick in die Luft. Aus der Zweithand stellst du es mit Schleichen und Rechtsklick hin.</p>
     </div><div><img src="img/radio-ruecken.webp" width="960" height="540" loading="lazy" alt="Spielfigur mit leuchtendem Baustellenradio auf dem Rücken"></div></li>
   </ol>
@@ -197,21 +202,33 @@ footer .in{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;al
       <h3>1. Alles bauen</h3>
       <p><b>AUX-Stecker:</b> oben rechts Goldbarren, in der Mitte Redstone, unten links schwarze Wolle.</p>
       <p><b>8 LED-Streifen:</b> oben und unten je drei Glasscheiben, in der Mitte Redstone, Leuchtsteinstaub, Redstone.</p>
+      <p><b>8 Raumlicht-LED-Streifen:</b> oben und unten je drei Glasscheiben, in der Mitte Leuchtsteinstaub, Redstone-Lampe, Leuchtsteinstaub.</p>
       <p><b>4 Matrix-Displays:</b> Eisenbarren in die Ecken, oben und unten eine Glasscheibe, in der Mitte Redstone, Redstone-Lampe, Redstone.</p>
       <p><b>2 Lautsprecher:</b> oben Eisenbarren, schwarze Wolle, Eisenbarren. Mitte Eisenbarren, Notenblock, Eisenbarren. Unten Eisenbarren, Redstone, Eisenbarren.</p>
       <p><b>Subwoofer:</b> schwarze Wolle in die Ecken, oben und an den Seiten Eisenbarren, in der Mitte ein Notenblock, unten ein Redstoneblock.</p>
     </div><div><img src="img/club.webp" width="960" height="540" loading="lazy" alt="Dunkler Raum mit DJ-Pult, leuchtenden LED-Streifen in Regenbogenfarben, Matrix-Display und Boxen"></div></li>
     <li class="step"><div>
       <h3>2. Verbinden, ganz ohne Kabel</h3>
-      <p>Klicke mit dem AUX-Stecker auf das Mischpult oder das Baustellenradio und danach auf Lampen und Boxen. Ein Klick verbindet einen ganzen Streifen oder eine ganze Display-Wand, noch ein Klick trennt sie. Am Radio stellst du Muster, Farbe und Helligkeit unter „Licht“ ein.</p>
+      <p>Klicke mit dem AUX-Stecker auf das Mischpult oder das Baustellenradio und danach auf Lampen und Boxen. Ein Klick verbindet einen ganzen Streifen oder eine ganze Display-Wand, noch ein Klick trennt sie. Am Radio stellst du Muster, Farbe und Helligkeit unter „Licht“ ein. Zwischen Quelle und Gerät dürfen bis zu 300 Blöcke liegen.</p>
       <p>Lautsprecher drehen sich beim Aufstellen zu dir. Mit der leeren Hand richtest du sie neu aus. LED-Streifen drehst du genauso.</p>
-      <p>Subwoofer werden nebeneinander zu einer großen Box, höchstens 3 mal 3. Je größer, desto mehr Bass.</p>
+      <p>Subwoofer werden nebeneinander zu einer großen Box, höchstens 3 mal 3. Je größer, desto mehr Bass. Sie passen auch in die Decke: Klicke von unten dagegen, dann zeigen sie nach unten.</p>
     </div><div><img src="img/subwoofer.webp" width="960" height="540" loading="lazy" alt="Großer Subwoofer aus drei mal drei Blöcken"></div></li>
     <li class="step"><div>
       <h3>3. Licht steuern</h3>
       <p>Öffne das Mischpult und klicke oben auf „LICHT“. Dort wählst du Muster, Farben und Tempo, schreibst einen Text fürs Display und stellst Boxen und Subwoofer lauter oder leiser. „AUTO“ wechselt von selbst durch.</p>
       <p>Strobo zu grell? Schalte in Minecraft in den Barrierefreiheitseinstellungen „Blitzlichter verstecken“ ein, dann leuchtet es bei dir nur sanft.</p>
     </div><div><img src="img/licht-fenster.webp" width="960" height="540" loading="lazy" alt="Seite für Licht und Boxen im Fenster des DJ-Pults"></div></li>
+    <li class="step"><div>
+      <h3>4. Den ganzen Raum färben</h3>
+      <p>Raumlicht-LED-Streifen sind immer an, auch ohne Musik, und tauchen Wände, Boden und Decke in ihre Farbe. Die leere Hand schaltet zur nächsten Farbe, mit einem Farbstoff wählst du sie direkt. Er wird nicht verbraucht. Schleichen und Rechtsklick dreht einen Streifen.</p>
+      <p>Verbindest du sie mit dem AUX-Stecker, flackern sie leicht mit der Musik.</p>
+    </div><div><img src="img/raumlicht.webp" width="960" height="540" loading="lazy" alt="Raum in pinkem Licht mit Raumlicht-Streifen an den Wänden und großem Subwoofer in der Decke"></div></li>
+    <li class="step"><div>
+      <h3>5. Spotlights setzen</h3>
+      <p>Ein Spotlight wirft einen Lichtkreis auf Boden, Wand oder Decke. Mach einen Rechtsklick darauf und zieh den Kreis im Menü dorthin, wo er sitzen soll. Darunter stellst du Größe, Helligkeit und Farbe ein und siehst das Ergebnis sofort im Raum.</p>
+      <p>Mit dem Mausrad änderst du die Größe, mit den Pfeiltasten verschiebst du den Kreis ganz fein. Verbindest du das Spotlight mit dem AUX-Stecker, pulsiert es mit der Musik.</p>
+      <p>Rezept für zwei Stück: oben drei Eisenbarren, in der Mitte Redstone, Redstone-Lampe, Redstone, unten in der Mitte Glas.</p>
+    </div><div><img src="img/spotlight.webp" width="960" height="540" loading="lazy" alt="Dunkler Raum mit farbigen Lichtkreisen und dem Menü zum Einstellen eines Spotlights"></div></li>
   </ol>
 </div></section>
 
@@ -240,7 +257,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;al
   <details><summary>Ich höre das Radio nicht</summary><p>Stelle in Minecraft unter „Musik &amp; Geräusche“ den Regler für Plattenspieler und Notenblöcke höher. Alle Mitspieler brauchen Version 4.7.0. Eigene Dateien dürfen höchstens 30 MB groß sein.</p></details>
   <details><summary>Das Radio von jemand anderem nervt</summary><p>Drücke Alt + M. Trägst du selbst ein Radio, klicke dort auf „Mitspieler“. Dann kannst du die Radios jedes Mitspielers leiser stellen oder stummschalten, oder alle auf einmal. Das gilt nur für dich.</p></details>
   <details><summary>Die BPM am DJ-Pult stimmen nicht</summary><p>Klick auf „TAP“ mindestens viermal im Takt, oder auf „½“ und „x2“, wenn es genau halb oder doppelt so viel ist. Mit „GRID“ legst du fest, dass genau hier ein Schlag ist.</p></details>
-  <details><summary>Meine LED-Streifen bleiben dunkel</summary><p>Klicke mit dem AUX-Stecker erst auf das Mischpult oder das Radio und dann auf den Streifen. Er darf höchstens 64 Blöcke vom Mischpult oder 32 vom Radio entfernt sein, und es muss Musik laufen. Prüfe auch, ob im Mischpult unter „LICHT“ der Knopf „DUNKEL“ an ist oder im Radio unter „Licht“ die Helligkeit auf „aus“ steht.</p></details>
+  <details><summary>Meine LED-Streifen bleiben dunkel</summary><p>Klicke mit dem AUX-Stecker erst auf das Mischpult oder das Radio und dann auf den Streifen. Er darf höchstens 300 Blöcke entfernt sein, und es muss Musik laufen. Prüfe auch, ob im Mischpult unter „LICHT“ der Knopf „DUNKEL“ an ist oder im Radio unter „Licht“ die Helligkeit auf „aus“ steht.</p></details>
   <details><summary>Geht am DJ-Pult auch YouTube?</summary><p>Nein. YouTube erlaubt nicht, den Ton eines Videos herauszuziehen. Es gehen MP3- und OGG-Dateien bis 30 MB und 12 Minuten.</p></details>
   <details><summary>Geht im Radio auch Spotify?</summary><p>Nein. Spotify gibt den Ton nicht an Spiele weiter und erlaubt es in seinen Regeln auch nicht.</p></details>
   <details><summary>Kann Discord anzeigen, wer gerade spielt?</summary><p>Ja, mit Host, Mitspielern und Uhrzeit. Auch neue Mod-Versionen werden dort mit ihren Neuerungen gemeldet. Klicke in Discord auf „Kanal bearbeiten“, „Integrationen“, „Webhooks“, „Neuer Webhook“ und dann auf „Webhook-URL kopieren“. Im Spiel öffnest du das GitHub-Menü, klickst oben rechts auf „Discord“ und dann auf „Einfügen“. Das macht nur eine Person. Alle, die spielen, brauchen Version 4.4.0 oder neuer. Die URL ist wie ein Passwort, gib sie niemandem.</p></details>
