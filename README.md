@@ -16,7 +16,7 @@ Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
-1. `weltteilen-4.10.1.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
+1. `weltteilen-4.11.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
 2. Einzelspieler → unten **GitHub**. Der Mod führt durch [Konto](https://github.com/signup) und
    [Token](https://github.com/settings/tokens/new?scopes=repo&description=Welt%20Teilen%20Mod) (Haken bei `repo` ist gesetzt).
    Token kopieren, **Einfügen**. Mit der GitHub CLI (`gh auth login`) ist kein Token nötig.
@@ -78,3 +78,14 @@ Frühere Versionen liegen in `archiv` (v3 = Variante mit Passwort).
 
 Neue Version veröffentlichen: Nummer in `build.ps1` und `neoforge.mods.toml` erhöhen, bauen, die Jar als `weltteilen-X.Y.Z.jar`
 an ein neues Release (latest) hängen. Für eine andere Minecraft-Version die erste Zahl erhöhen.
+
+## DJ-Pult (ab 4.11.0)
+
+Rezepte (je von oben nach unten): **CDJ** Eisenbarren/Leuchtstein/Eisenbarren, Diamant/Plattenspieler/Diamant,
+Eisenbarren/Verstärker/Eisenbarren. **DJ-Mischpult** Eisenbarren/Komparator/Eisenbarren,
+Notenblock/Diamantblock/Notenblock, Eisenbarren/Redstoneblock/Eisenbarren.
+
+Bis zu sechs CDJs auf gleicher Höhe neben das Mischpult oder aneinander stellen. Rechtsklick auf Mischpult oder CDJ öffnet
+alle Decks. Lieder kommen aus `radio-musik` (höchstens 30 MB und 12 Minuten). Tasten: 1 bis 6 Play, mit Umschalt Cue, mit
+Strg Sync, mit Alt Kopfhörer, Pfeile links/rechts Crossfader, Leertaste Beat-Effekt. Alle brauchen 4.11.0: Wer die Welt mit
+einer älteren Version öffnet, kann damit die Geräte darin löschen.
