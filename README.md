@@ -8,7 +8,8 @@ GitHub-Menü auf **Beitreten**. Die PCs verbinden sich direkt und verschlüsselt
 tauschen sie über das private Repository aus. Lässt ein Anschluss das nicht zu, meldet der Mod das.
 
 Host-Übergabe (ab 4.9.0): Geht der Host über ESC ins Hauptmenü, übernimmt automatisch, wer am längsten dabei ist. Die
-anderen sehen kurz einen Ladebildschirm und sind dann wieder in der Welt. Der alte Host lässt das Spiel offen, bis die
+anderen laufen so lange in der Welt weiter (ab 4.18.0), beim Wechsel steht das Bild kurz still. Bauen, Kisten und Chat
+gehen erst danach wieder. Der alte Host lässt das Spiel offen, bis die
 Übergabe fertig ist. Bei einem Absturz oder beim Schließen mit dem X gibt es keine Übergabe.
 
 Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
@@ -16,7 +17,7 @@ Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
-1. `weltteilen-4.17.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
+1. `weltteilen-4.18.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
 2. Einzelspieler → unten **GitHub**. Der Mod führt durch [Konto](https://github.com/signup) und
    [Token](https://github.com/settings/tokens/new?scopes=repo&description=Welt%20Teilen%20Mod) (Haken bei `repo` ist gesetzt).
    Token kopieren, **Einfügen**. Mit der GitHub CLI (`gh auth login`) ist kein Token nötig.
@@ -112,6 +113,7 @@ verbindet alles Zusammenhängende, ein zweiter trennt es. Reichweite: 300 Blöck
 - **LED-Streifen** und **Matrix-Display**: Muster, Farben, Text und Strobo im Mischpult unter „LICHT“ (Taste L). Am Radio unter „Licht“: Muster, Farbe und Helligkeit, „Text“ zeigt den Titel.
 - **Lautsprecher**: drehen sich zu dir, mit leerer Hand neu ausrichten.
 - **Raumlicht-LED-Streifen** (ab 4.17.0): immer an, färben den ganzen Raum. Leere Hand: nächste Farbe, Farbstoff: Farbe direkt wählen, Schleichen + Rechtsklick: drehen. Am AUX-Stecker flackern sie leicht mit der Musik.
+- **Radio mit Geräten umstellen** (ab 4.18.0): Das Radio merkt sich, was mit dem AUX-Stecker verbunden ist. Abbauen, mitnehmen und innerhalb von 300 Blöcken wieder hinstellen, dann ist alles wieder verbunden. Unterwegs schweigen die Boxen.
 - **Spotlight** (ab 4.17.0): Lichtkreis auf Boden, Wand oder Decke. Rechtsklick: Menü für Position, Größe, Farbe und Helligkeit. Farbstoff: Farbe direkt wählen. Am AUX-Stecker pulsiert es mit der Musik.
 - **Subwoofer**: bis 3 mal 3 werden zu einer großen Box, ab 4.17.0 auch in der Decke (von unten dagegen klicken).
 
