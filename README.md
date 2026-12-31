@@ -8,7 +8,7 @@ GitHub-Menü auf **Beitreten**. Die PCs verbinden sich direkt und verschlüsselt
 tauschen sie über das private Repository aus. Lässt ein Anschluss das nicht zu, meldet der Mod das.
 
 Host-Übergabe (ab 4.9.0): Geht der Host über ESC ins Hauptmenü, übernimmt automatisch, wer am längsten dabei ist. Die
-anderen laufen so lange in der Welt weiter (ab 4.18.0), beim Wechsel steht das Bild kurz still. Bauen, Kisten und Chat
+anderen laufen so lange in der Welt weiter (ab 4.18.0), beim Wechsel steht das Bild mit vielen Mods bis zu einer Minute still, das ist normal. Bauen, Kisten und Chat
 gehen erst danach wieder. Der alte Host lässt das Spiel offen, bis die
 Übergabe fertig ist. Bei einem Absturz oder beim Schließen mit dem X gibt es keine Übergabe.
 
@@ -17,7 +17,7 @@ Es können mehrere Freunde mitmachen, alle Eingeladenen dürfen hochladen.
 Website mit Download, Anleitung und Video: <https://raketenbomber.github.io/welt-teilen/>
 
 ## Alle
-1. `weltteilen-4.18.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
+1. `weltteilen-4.19.0.jar` in den `mods`-Ordner legen, ältere `weltteilen`-Dateien löschen.
 2. Einzelspieler → unten **GitHub**. Der Mod führt durch [Konto](https://github.com/signup) und
    [Token](https://github.com/settings/tokens/new?scopes=repo&description=Welt%20Teilen%20Mod) (Haken bei `repo` ist gesetzt).
    Token kopieren, **Einfügen**. Mit der GitHub CLI (`gh auth login`) ist kein Token nötig.
@@ -28,7 +28,8 @@ Prüfsumme und legt sie in den `mods`-Ordner. Die alte Datei wird beim nächsten
 Ab 4.8.0 übernimmt die neue Version ohne Neustart, sobald du im Startbildschirm bist, mit Ladebalken oben. Gesucht wird
 beim Start, alle zehn Minuten und beim Zurückkommen in den Startbildschirm. Ändert sich der feste Teil (Radio, Blöcke),
 gilt die neue Version erst ab dem nächsten Start.
-Ab 4.4.0 kann eine Nachricht in Discord zeigen, wer gerade spielt, seit wann und wie lange die letzte Runde war:
+Eine Nachricht in Discord zeigt, wer gerade spielt und wie lange schon, dazu die letzte Runde und die Spielzeiten pro
+Woche und insgesamt (ab 4.19.0). Meldungen über neue Versionen verschwinden dort nach etwa 4 Stunden:
 in Discord einen Webhook für den Kanal erstellen, URL kopieren, im GitHub-Menü auf **Discord** und **Einfügen** klicken.
 Ab 4.15.0 stehen dort auch der Host und alle, die mit dabei sind. Startet jemand eine neue Mod-Version zum ersten Mal,
 kommt einmal eine Nachricht mit den Neuerungen (Texte in `News.java`).
